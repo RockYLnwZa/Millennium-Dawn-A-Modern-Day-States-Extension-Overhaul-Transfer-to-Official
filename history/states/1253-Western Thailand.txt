@@ -1,0 +1,33 @@
+state = {
+	id = 1253
+	name = "STATE_1253"
+
+	resources = {
+		steel = 5
+	}
+
+	history = {
+		owner = SIA
+		victory_points = { 4319 5 }
+		victory_points = { 7312 5 }
+		victory_points = { 7587 1 }
+
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 2
+			arms_factory = 1
+			air_base = 2
+			fossil_powerplant = 1
+		}
+		add_core_of = SIA
+		set_variable = { state_renewable_capacity_factor_modifier_var = 0.747 }
+		set_variable = { productivity_state_var = 377 }
+	}
+
+	provinces = {
+		4319 4348 4566 7312 7559 7587 10193
+	}
+	manpower = 3600000
+	buildings_max_level_factor = 1.000
+	state_category = state_04
+}

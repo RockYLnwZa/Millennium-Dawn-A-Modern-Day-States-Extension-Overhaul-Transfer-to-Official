@@ -1,0 +1,53 @@
+state = {
+	id = 1252
+	name = "STATE_1252"
+
+	resources = {
+		rubber = 20
+	}
+
+	history = {
+		owner = SIA
+		victory_points = { 10293 1 }
+    	victory_points = { 7292 1 }
+		victory_points = { 4433 5}
+		set_variable = { state_renewable_capacity_factor_modifier_var = 0.747 }
+		
+		buildings = {
+			infrastructure = 2
+			internet_station = 2
+			industrial_complex = 3
+			offices = 1
+			dockyard = 1
+			air_base = 3
+			4433 = {
+				naval_base = 8
+				naval_facility = 1
+				naval_headquarters = {
+					level = 1
+					allowed = {
+						has_dlc = "No Compromise, No Surrender"
+					}
+				}
+			}
+			fossil_powerplant = 2
+			composite_plant = 1
+			synthetic_refinery = 1
+		}
+
+		add_core_of = SIA
+		set_variable = { productivity_state_var = 850 }
+
+		add_province_modifier = {
+			static_modifiers = { terrain_pattaya }
+			province = { id = 4433 }
+		}
+	}
+
+	provinces = {
+		1244 4433 7225 7292 10293 12224
+	}
+	manpower = 4200000
+	buildings_max_level_factor = 1.000
+	state_category = state_05
+}

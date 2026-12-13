@@ -4,62 +4,59 @@ state = {
 
 	resources = {
 		oil = 1
-		rubber = 32
+		rubber = 20
+		steel = 5
+		chromium = 9
 	}
 
 	history = {
 		owner = SIA
 		set_variable = { state_renewable_capacity_factor_modifier_var = 0.639 }
-		victory_points = {
-			10384 5
-		}
-		victory_points = {
-			12195 5
-		}
-		victory_points = {
-			12373 5
-		}
-		victory_points = {
-			1548 1
-		}
-		victory_points = {
-			4511 1
-		}
-		victory_points = {
-			10425 1
-		}
-		buildings = {
-			infrastructure = 0
-			internet_station = 0
-			arms_factory = 1
-			industrial_complex = 6
-			offices = 2
-			renewable_energy_infra = 2
-			air_base = 2
-			fossil_powerplant = 4
+		
+		victory_points = { 12360 10 }
+		victory_points = { 10384 1 }
+		victory_points = { 12373 1 }
+		victory_points = { 12402 1 }
+		victory_points = { 1548 1 }
+		victory_points = { 4511 1 }
+		victory_points = { 10425 5 }
 
+		buildings = {
+			infrastructure = 2
+			internet_station = 1
+			arms_factory = 1
+			industrial_complex = 3
+			offices = 1
+			renewable_energy_infra = 1
+			air_base = 5
+			fossil_powerplant = 2
 		}
+
+		add_state_modifier = {
+			modifier = {
+				local_resources_factor = 0.50
+				state_production_speed_buildings_factor = 0.15
+				local_building_slots_factor = 0.20
+			}
+		}
+
 		add_core_of = SIA
-		set_variable = { productivity_state_var = 370 }
+		set_variable = { productivity_state_var = 250 }
 
 		add_province_modifier = {
 			static_modifiers = { terrain_udon_thani }
-			province = { id = 10384 }
+			province = { id = 12360 }
 		}
 		add_province_modifier = {
 			static_modifiers = { terrain_khon_kaen }
 			province = { id = 12373 }
 		}
-		add_province_modifier = {
-			static_modifiers = { terrain_nakhon_ratchasima }
-			province = { id = 12195 }
-		}
 	}
 
 	provinces = {
-		1357 1535 1548 4511 4582 7516 7601 10384 10425 10438 12195 12264 12360 12373 12388 12402 12417 12431 160
+		1357 1535 1548 4511 4582 7516 10384 10425 12360 12373 12402 159 160
 	}
-	manpower = 18579547
+	manpower = 10000000
 	buildings_max_level_factor = 1.000
-	state_category = state_11
+	state_category = state_08
 }
