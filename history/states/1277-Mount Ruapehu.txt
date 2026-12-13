@@ -1,0 +1,26 @@
+state = {
+	id = 1277
+	name = "STATE_1277"
+
+	history = {
+		owner = NZL
+		add_core_of = NZL
+		victory_points = {
+			1786 5
+		}
+		buildings = {
+			infrastructure = 2
+			internet_station = 1
+			air_base = 1
+		}
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.472 }
+		set_variable = { productivity_state_var = 650 }
+	}
+
+	provinces = {
+		1786
+	}
+	manpower = 25000
+	buildings_max_level_factor = 1.000
+	state_category = state_00
+}

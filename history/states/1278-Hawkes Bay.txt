@@ -1,0 +1,52 @@
+state = {
+	id = 1278
+	name = "STATE_1278"
+
+    resources = {
+		oil = 3
+		rubber = 4
+	}
+
+	history = {
+		owner = NZL
+		add_core_of = NZL
+		victory_points = {
+			1801 2
+		}
+        victory_points = {
+			4748 1
+		}
+		victory_points = {
+			10609 2
+		}
+		victory_points = {
+			10710 1
+		}
+        
+		buildings = {
+			infrastructure = 2
+			internet_station = 1
+			10609 = {
+				naval_base = 2
+			}
+		}
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.472 }
+		set_variable = { productivity_state_var = 1020 }
+
+		add_province_modifier = {
+			static_modifiers = { terrain_hastings }
+			province = { id = 1801 }
+		}
+        add_province_modifier = {
+			static_modifiers = { terrain_gisborne }
+			province = { id = 4748 }
+		}
+	}
+
+	provinces = {
+		1801 4748 7742 10609 10710 
+	}
+	manpower = 180000
+	buildings_max_level_factor = 1.000
+	state_category = state_02
+}
