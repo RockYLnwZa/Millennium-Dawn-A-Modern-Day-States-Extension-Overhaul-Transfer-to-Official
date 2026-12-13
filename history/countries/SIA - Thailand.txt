@@ -1,4 +1,4 @@
-capital = 508
+capital = 1251
 
 2000.1.1 = {
 	set_variable = { currency_strength = 0.7 }
@@ -48,6 +48,7 @@ capital = 508
 			nsb_gun_technology_1 = 1
 			nsb_AA_autocannon_1 = 1
 			nsb_SHORAD_missile_1 = 1
+
 		}
 
 		#Armoured vehicle variants
@@ -113,6 +114,7 @@ capital = 508
 			set_oob = "SIA_2000_nonnsb"
 			set_technology = {
 				Early_APC = 1
+				Early_APC = 1
 				APC_1 = 1
 				MBT_1 = 1
 				IFV_1 = 1
@@ -125,6 +127,7 @@ capital = 508
 				attack_helicopter_1 = 1
 				transport_helicopter_2 = 1
 				transport_helicopter_1 = 1
+
 			}
 		}
 	}
@@ -142,6 +145,7 @@ capital = 508
 			countermeasures_1 = 1
 			engines_2 = 1
 			air_weapons_1 = 1
+
 		}
 		else = {
 			set_air_oob = "SIA_2000_nonbba"
@@ -164,7 +168,7 @@ capital = 508
 		light_regulations
 
 		ASEAN_Member
-		corruption_level_07
+		corruption_level_05
 		buddism
 		stable_growth
 		defence_02
@@ -385,6 +389,7 @@ capital = 508
 
 		tech_landing_craft_1 = 1
 		internet_2 = 1
+
 	}
 
 	if = {
@@ -707,6 +712,27 @@ capital = 508
 	recruit_character = SIA_taweesak_somapha
 	recruit_character = SIA_chumpol_patchusanont
 	recruit_character = SIA_sathiraphan_keyanon
+	recruit_character = SIA_prayut_chan_o_cha
+	recruit_character = SIA_srivara_rangsipramanakul
+	recruit_character = SIA_ronnakorn_mungmai
+	recruit_character = SIA_yongyut_hansomsri
+	recruit_character = SIA_nipat_thonglek
+	recruit_character = SIA_prakarn_chonlayuth
+	recruit_character = SIA_sommai_kaotira
+	recruit_character = SIA_aksara_kerdphol
+	recruit_character = SIA_thanom_kittikachorn
+	recruit_character = SIA_kamthon_phumhiran
+	recruit_character = SIA_suthinunt_samanruk
+	recruit_character = SIA_surasak_hrunrerongrom
+	recruit_character = SIA_narong_pipattanasai
+	recruit_character = SIA_kraisorn_chansuwanich
+	recruit_character = SIA_cherngchai_chomcherngpat
+	recruit_character = SIA_jirapol_wongwit
+	recruit_character = SIA_prachin_jantong
+	recruit_character = SIA_itthaporn_subhawong
+	recruit_character = SIA_treatat_sonjeng
+	recruit_character = SIA_alongkorn_wannarot
+	recruit_character = SIA_surapong_suwana_adth
 	## Service chiefs and intelligence head - advisor-only, no commander-roster cost.
 	recruit_character = SIA_charoenchai_hinthao
 	recruit_character = SIA_punpakdee_pattanakul
