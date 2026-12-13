@@ -1,0 +1,36 @@
+state = {
+	id = 1257
+	name = "STATE_1257"
+
+	resources = {
+		rubber = 15
+		oil = 2 
+	}
+
+	history = {
+		owner = VIE
+		victory_points = { 12232 3 } #Vung Tau
+		victory_points = { 1396 1 } #My Tho
+		
+		buildings = {
+			infrastructure = 2
+			internet_station = 1
+			industrial_complex = 2
+			air_base = 2
+		}
+		
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.391 }
+		set_variable = { hydroelectric_energy_production_var = 0.200 }
+		set_variable = { hydroelectric_energy_storage_var = 0 }
+		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
+		add_core_of = VIE
+		set_variable = { productivity_state_var = 500 }
+	}
+
+	provinces = {
+		1396 10261 12232 7238 7347
+	}
+	manpower = 4500000
+	buildings_max_level_factor = 1.000
+	state_category = state_05
+}
