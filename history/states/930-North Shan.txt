@@ -5,25 +5,11 @@ state = {
 	history = {
 		owner = BRM
 		set_variable = { state_renewable_capacity_factor_modifier_var = 0.613 }
-		victory_points = {
-			7974 5
-		}
-		victory_points = {
-			1170 5
-		}
-		victory_points = {
-			1566 1
-		}
-		victory_points = {
-			2061 1
-		}
-		victory_points = {
-			7909 1
-		}
-
-		victory_points = {
-			12363 1
-		}
+		victory_points = { 1170 5 }
+		victory_points = { 1566 1 }
+		victory_points = { 2061 1 }
+		victory_points = { 12363 1 }
+		
 		buildings = {
 			infrastructure = 0
 			air_base = 1
@@ -40,9 +26,9 @@ state = {
 	}
 
 	provinces = {
-		135 140 1170 1566 2061 4175 7562 7909 7974 12363 14520 14522 14523
+		135 140 1170 1566 2061 7562 12363 14046 14520
 	}
-	manpower = 2766070
+	manpower = 1500000 
 	buildings_max_level_factor = 1.000
 	state_category = state_03
 }
