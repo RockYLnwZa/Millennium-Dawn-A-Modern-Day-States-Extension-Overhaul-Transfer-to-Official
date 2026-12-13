@@ -172,9 +172,6 @@ characters = {
 			}
 		}
 		field_marshal = {
-			visible = {
-				date > 2017.10.1
-			}
 			traits = { thorough_planner brilliant_strategist }
 			skill = 4
 			attack_skill = 4
@@ -183,9 +180,6 @@ characters = {
 			logistics_skill = 1
 		}
 		advisor = {
-			visible = {
-				date > 2017.10.1
-			}
 			slot = army_chief
 			idea_token = chalermchai_sitthisart
 			traits = {
@@ -228,9 +222,6 @@ characters = {
 			}
 		}
 		corps_commander = {
-			visible = {
-				date > 2018.10.1
-			}
 			traits = { armoured_cavalry_officer inflexible_strategist }
 			skill = 4
 			attack_skill = 4
@@ -249,9 +240,6 @@ characters = {
 			}
 		}
 		corps_commander = {
-			visible = {
-				date > 2020.10.1
-			}
 			traits = { jungle_rat fortress_buster }
 			skill = 4
 			attack_skill = 4
@@ -784,9 +772,6 @@ characters = {
 			}
 		}
 		corps_commander = {
-			visible = {
-				date > 2024.10.1
-			}
 			traits = { jungle_rat desperate_defender }
 			skill = 3
 			attack_skill = 1
@@ -805,9 +790,6 @@ characters = {
 			}
 		}
 		field_marshal = {
-			visible = {
-				date > 2023.10.1
-			}
 			traits = { thorough_planner politically_connected }
 			skill = 3
 			attack_skill = 3
@@ -816,9 +798,6 @@ characters = {
 			logistics_skill = 1
 		}
 		advisor = {
-			visible = {
-				date > 2023.10.1
-			}
 			slot = army_chief
 			idea_token = songwit_noonpakdee
 			allowed = {
@@ -843,9 +822,6 @@ characters = {
 			}
 		}
 		advisor = {
-			visible = {
-				date > 2023.10.1
-			}
 			slot = high_command
 			idea_token = adung_phaniam
 			ledger = navy
@@ -861,9 +837,6 @@ characters = {
 			}
 		}
 		navy_leader = {
-			visible = {
-				date > 2023.10.1
-			}
 			traits = { bold superior_tactician }
 			skill = 3
 			attack_skill = 3
@@ -897,21 +870,6 @@ characters = {
 		}
 	}
 
-	SIA_udomchai_thammasarorat = {
-		name = "Udomchai Thammasarorat"
-		corps_commander = {
-			visible = {
-				date > 2018.10.1
-			}
-			traits = { jungle_rat swamp_fox ambusher }
-			skill = 3
-			attack_skill = 3
-			defense_skill = 3
-			planning_skill = 2
-			logistics_skill = 2
-		}
-	}
-
 	SIA_intel_chief_nia = {
 		name = "Director, National Intelligence Agency"
 		advisor = {
@@ -927,6 +885,406 @@ characters = {
 			ai_will_do = {
 				factor = 1
 			}
+		}
+	}
+
+	# ==========================================
+	# 🎖️ กลุ่มตัวละครเสริมใหม่ (ตรวจสอบและแก้ไขชื่อสะกดถูกต้อง)
+	# ==========================================
+
+	SIA_prayut_chan_o_cha = {
+		name = "Prayut Chan-o-cha"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Prayut_Chan_o_cha_small.dds"
+				large = "gfx/leaders/SIA/Prayut_Chan_o_cha.dds"
+			}
+		}
+		corps_commander = {
+			traits = { armoured_cavalry_officer expert_planner defensive_doctrine }
+			skill = 4
+			attack_skill = 3
+			defense_skill = 4
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+
+	SIA_srivara_rangsipramanakul = {
+		name = "Srivara Rangsipramanakul"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Srivara_Rangsipramanakul_small.dds"
+				large = "gfx/leaders/SIA/Srivara_Rangsipramanakul.dds"
+			}
+		}
+		corps_commander = {
+			traits = { harsh_leader security_expert }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+
+	SIA_ronnakorn_mungmai = {
+		name = "Ronnakorn Mungmai"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Ronnakorn_Mungmai_small.dds"
+				large = "gfx/leaders/SIA/Ronnakorn_Mungmai.dds"
+			}
+		}
+		corps_commander = {
+			traits = { armoured_cavalry_officer panzer_leader }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+
+	SIA_yongyut_hansomsri = {
+		name = "Yongyut Hansomsri"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Yongyut_Hansomsri_small.dds"
+				large = "gfx/leaders/SIA/Yongyut_Hansomsri.dds"
+			}
+		}
+		corps_commander = {
+			traits = { panzer_expert comb_arms_expert }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+
+	SIA_nipat_thonglek = {
+		name = "Nipat Thonglek"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Nipat_Thonglek_small.dds"
+				large = "gfx/leaders/SIA/Nipat_Thonglek.dds"
+			}
+		}
+		corps_commander = {
+			traits = { skilled_staffer thorough_planner }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+
+	SIA_udomchai_thammasarorat = {
+		name = "Udomchai Thammasarorat"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Udomchai_Thammasarorat_small.dds"
+				large = "gfx/leaders/SIA/Udomchai_Thammasarorat.dds"
+			}
+		}
+		corps_commander = {
+			traits = { infantry_leader organizer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+
+	SIA_prakarn_chonlayuth = {
+		name = "Prakarn Chonlayuth"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Prakarn_Chonlayuth_small.dds"
+				large = "gfx/leaders/SIA/Prakarn_Chonlayuth.dds"
+			}
+		}
+		corps_commander = {
+			traits = { commando jungle_rat }
+			skill = 3
+			attack_skill = 4
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+
+	SIA_sommai_kaotira = {
+		name = "Sommai Kaotira"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Sommai_Kaotira_small.dds"
+				large = "gfx/leaders/SIA/Sommai_Kaotira.dds"
+			}
+		}
+		corps_commander = {
+			traits = { defensive_doctrine expert_staffer }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+
+	SIA_aksara_kerdphol = {
+		name = "Aksara Kerdphol"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Aksara_Kerdphol_small.dds"
+				large = "gfx/leaders/SIA/Aksara_Kerdphol.dds"
+			}
+		}
+		corps_commander = {
+			traits = { skilled_staffer charismatic }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 4
+			logistics_skill = 3
+		}
+	}
+
+	SIA_thanom_kittikachorn = {
+		name = "Thanom Kittikachorn"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Thanom_Kittikachorn_small.dds"
+				large = "gfx/leaders/SIA/Thanom_Kittikachorn.dds"
+			}
+		}
+		corps_commander = {
+			traits = { old_guard defensive_doctrine }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 2
+		}
+	}
+
+	SIA_kamthon_phumhiran = {
+		name = "Kamthon Phumhiran"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Kamthon_Phumhiran_small.dds"
+				large = "gfx/leaders/SIA/Kamthon_Phumhiran.dds"
+			}
+		}
+		navy_leader = {
+			traits = { capital_ships_expert fleet_protector }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 2
+			coordination_skill = 3
+		}
+	}
+
+	SIA_suthinunt_samanruk = {
+		name = "Suthinunt Samanruk"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Suthinunt_Samanruk_small.dds"
+				large = "gfx/leaders/SIA/Suthinunt_Samanruk.dds"
+			}
+		}
+		navy_leader = {
+			traits = { fleet_protector superior_tactician }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+
+	SIA_surasak_hrunrerongrom = {
+		name = "Surasak Hrunrerongrom"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Surasak_Hrunrerongrom_small.dds"
+				large = "gfx/leaders/SIA/Surasak_Hrunrerongrom.dds"
+			}
+		}
+		navy_leader = {
+			traits = { naval_lineage spotter }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+
+	SIA_narong_pipattanasai = {
+		name = "Narong Pipattanasai"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Narong_Pipattanasai_small.dds"
+				large = "gfx/leaders/SIA/Narong_Pipattanasai.dds"
+			}
+		}
+		navy_leader = {
+			traits = { chief_engineer blockade_runner }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 4
+			coordination_skill = 2
+		}
+	}
+
+	SIA_kraisorn_chansuwanich = {
+		name = "Kraisorn Chansuwanich"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Kraisorn_Chansuwanich_small.dds"
+				large = "gfx/leaders/SIA/Kraisorn_Chansuwanich.dds"
+			}
+		}
+		navy_leader = {
+			traits = { old_guard superior_tactician }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 3
+		}
+	}
+
+	SIA_cherngchai_chomcherngpat = {
+		name = "Cherngchai_Chomcherngpat"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Cherngchai_Chomcherngpat_small.dds"
+				large = "gfx/leaders/SIA/Cherngchai_Chomcherngpat.dds"
+			}
+		}
+		navy_leader = {
+			traits = { submarine_expert seawolf }
+			skill = 4
+			attack_skill = 4
+			defense_skill = 3
+			maneuvering_skill = 4
+			coordination_skill = 3
+		}
+	}
+
+	SIA_jirapol_wongwit = {
+		name = "Jirapol Wongwit"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Jirapol_Wongwit_small.dds"
+				large = "gfx/leaders/SIA/Jirapol_Wongwit.dds"
+			}
+		}
+		navy_leader = {
+			traits = { swift_swimmer superior_tactician }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			maneuvering_skill = 4
+			coordination_skill = 3
+		}
+	}
+
+	SIA_prachin_jantong = {
+		name = "Prachin Jantong"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Prachin_Jantong_small.dds"
+				large = "gfx/leaders/SIA/Prachin_Jantong.dds"
+			}
+		}
+		corps_commander = {
+			traits = { air_cavalry_leader expert_delegator }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+
+	SIA_itthaporn_subhawong = {
+		name = "Itthaporn_Subhawong"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Itthaporn_Subhawong_small.dds"
+				large = "gfx/leaders/SIA/Itthaporn_Subhawong.dds"
+			}
+		}
+		corps_commander = {
+			traits = { air_cavalry_leader ground_pounder }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+
+	SIA_treatat_sonjeng = {
+		name = "Treatat Sonjeng"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Treatat_Sonjeng_small.dds"
+				large = "gfx/leaders/SIA/Treatat_Sonjeng.dds"
+			}
+		}
+		corps_commander = {
+			traits = { skilled_staffer defensive_doctrine }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 4
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+
+	SIA_alongkorn_wannarot = {
+		name = "Alongkorn Wannarot"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Alongkorn_Wannarot_small.dds"
+				large = "gfx/leaders/SIA/Alongkorn_Wannarot.dds"
+			}
+		}
+		corps_commander = {
+			traits = { expert_delegator organizer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
+		}
+	}
+
+	SIA_surapong_suwana_adth = {
+		name = "Surapong Suwana Adth"
+		portraits = {
+			army = {
+				small = "gfx/leaders/SIA/small/Surapong_Suwana_adth_small.dds"
+				large = "gfx/leaders/SIA/Surapong_Suwana_adth.dds"
+			}
+		}
+		corps_commander = {
+			traits = { air_cavalry_leader organizer }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 3
+			logistics_skill = 3
 		}
 	}
 }
