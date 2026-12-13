@@ -4,14 +4,12 @@ state = {
 
 	resources = {
 		rubber = 6
+		steel = 4
 	}
 
 	history = {
 		owner = CBD
 		set_variable = { state_renewable_capacity_factor_modifier_var = 0.971 }
-		victory_points = {
-			7376 10
-		}
 		victory_points = {
 			12260 3
 		}
@@ -27,21 +25,15 @@ state = {
 			industrial_complex = 1
 			air_base = 3
 			fossil_powerplant = 2
-
 		}
 		add_core_of = CBD
 		set_variable = { productivity_state_var = 680 }
-
-		add_province_modifier = {
-			static_modifiers = { terrain_phnom_penh }
-			province = { id = 7376 }
-		}
 	}
 
 	provinces = {
-		4639 7319 7376 12260 164
+		164 170 172 1324 4639 7319 12260 12475
 	}
-	manpower = 6417888
+	manpower = 4067888
 	buildings_max_level_factor = 1.000
-	state_category = state_06
+	state_category = state_05
 }

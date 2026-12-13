@@ -1,0 +1,32 @@
+state = {
+	id = 1264
+	name = "STATE_1264"
+
+	history = {
+		owner = CBD
+		victory_points = { 10177 5 }
+		victory_points = { 4359 1 }
+		victory_points = { 10134 1 }
+		
+		buildings = {
+			infrastructure = 1
+			internet_station = 0
+		}
+		
+		add_core_of = CBD
+		set_variable = { productivity_state_var = 400 }
+
+		add_province_modifier = {
+			static_modifiers = { terrain_battabang }
+			province = { id = 10177 }
+		}
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.031 }
+	}
+
+	provinces = {
+		1353 4359 5236 10134 10177 12191
+	}
+	manpower = 1416969
+	buildings_max_level_factor = 1.000
+	state_category = state_02
+}
