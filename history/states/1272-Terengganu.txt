@@ -1,0 +1,31 @@
+state = {
+	id = 1272
+	name = "STATE_1272"
+
+	resources = {
+		oil = 5
+		rubber = 8
+	}
+
+	history = {
+		owner = MAY
+		set_variable = { state_renewable_capacity_factor_modifier_var = 0.566 }
+		victory_points = {
+			6023 3
+		}
+		buildings = {
+			infrastructure = 2
+			internet_station = 1
+			synthetic_refinery = 1
+		}
+		add_core_of = MAY
+		set_variable = { productivity_state_var = 376 }
+	}
+
+	provinces = {
+		4355 6023 12199
+	}
+	manpower = 850000
+	buildings_max_level_factor = 1.000
+	state_category = state_02
+}

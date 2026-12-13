@@ -1,0 +1,41 @@
+state = {
+	id = 1268
+	name = "STATE_1268"
+
+	resources = {
+		tungsten = 5
+		rubber = 12
+	}
+
+	history = {
+		owner = MAY
+		set_variable = { state_renewable_capacity_factor_modifier_var = 0.473 }
+		victory_points = {
+			1364 5
+		}
+		victory_points = {
+			12215 1
+		}
+		buildings = {
+			infrastructure = 2
+			internet_station = 1
+			industrial_complex = 1
+			arms_factory = 1
+			air_base = 1
+		}
+		add_core_of = MAY
+		set_variable = { productivity_state_var = 510 }
+
+		add_province_modifier = {
+			static_modifiers = { terrain_ipoh }
+			province = { id = 1364 }
+		}
+	}
+
+	provinces = {
+		4310 1364 12215 1376
+	}
+	manpower = 2050000
+	buildings_max_level_factor = 1.000
+	state_category = state_03
+}
