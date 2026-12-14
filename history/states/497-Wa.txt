@@ -42,9 +42,9 @@ state = {
 	}
 
 	provinces = {
-		132 138 4210 7400 14046 14519 14524 14525
+		132 138 4210 7400 14519 14524 14525
 	}
 	manpower = 792306
 	buildings_max_level_factor = 1.000
-	state_category = state_03
+	state_category = state_01
 }

@@ -1,8 +1,8 @@
 state = {
 	id = 520
 	name = "STATE_520"
-	manpower = 5512695
-	state_category = state_06
+	manpower = 4512695
+	state_category = state_05
 
 	resources = {
 		aluminium = 21
@@ -31,6 +31,6 @@ state = {
 	}
 
 	provinces = {
-		7238 12176 7271 1605 12109 1400 7380 1328 4363 1248 12150 7347
+		12176 7271 1605 12109 1400 7380 1328 4363 1248 12150
 	}
 }

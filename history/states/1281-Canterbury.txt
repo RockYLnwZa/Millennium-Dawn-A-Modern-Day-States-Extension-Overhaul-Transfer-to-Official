@@ -1,0 +1,53 @@
+state = {
+	id = 1281
+	name = "STATE_1281"
+
+    resources = {
+		oil = 3
+		chromium = 9
+	}
+
+	history = {
+		owner = NZL
+		add_core_of = NZL
+		victory_points = {
+			2197 5
+		}
+		victory_points = {
+			5195 1
+		}
+		victory_points = {
+			4819 1
+		}
+		victory_points = {
+			7839 1
+		}
+		buildings = {
+			infrastructure = 3
+			internet_station = 1
+			industrial_complex = 1
+			air_base = 2
+			2197 = {
+				naval_base = 2
+			}
+		}
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.620 }
+		set_variable = { productivity_state_var = 720 }
+
+		add_province_modifier = {
+			static_modifiers = { terrain_christchurch }
+			province = { id = 2197 }
+		}
+		add_province_modifier = {
+			static_modifiers = { terrain_timaru }
+			province = { id = 5195 }
+		}
+	}
+
+	provinces = {
+		2197 4819 5195 7839
+	}
+	manpower = 380000
+	buildings_max_level_factor = 1.000
+	state_category = state_01
+}

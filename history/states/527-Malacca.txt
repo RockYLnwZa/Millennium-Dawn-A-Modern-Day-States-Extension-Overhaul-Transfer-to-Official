@@ -4,25 +4,19 @@ state = {
 
 	resources = {
 		aluminium = 5
-		rubber = 52
+		rubber = 20
 	}
 
 	history = {
 		owner = MAY
 		set_variable = { state_renewable_capacity_factor_modifier_var = 0.505 }
 		victory_points = {
-			4412 3
-		}
-		victory_points = {
 			4424 5
-		}
-		victory_points = {
-			7427 5
 		}
 		buildings = {
 			infrastructure = 2
 			internet_station = 2
-			industrial_complex = 4
+			industrial_complex = 3
 			arms_factory = 1
 			dockyard = 1
 			offices = 2
@@ -37,19 +31,15 @@ state = {
 		set_variable = { productivity_state_var = 554 }
 
 		add_province_modifier = {
-			static_modifiers = { terrain_batu_pahat }
-			province = { id = 7427 }
-		}
-		add_province_modifier = {
 			static_modifiers = { terrain_johor_baru }
 			province = { id = 4424 }
 		}
 	}
 
 	provinces = {
-		4412 4424 7427 10313 3328 3334 3371 14183
+		4424 10313 3328 3334
 	}
-	manpower = 4287343
+	manpower = 2787343
 	buildings_max_level_factor = 1.000
-	state_category = state_05
+	state_category = state_04
 }

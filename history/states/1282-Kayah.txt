@@ -1,0 +1,25 @@
+state = {
+	id = 1282
+	name = "STATE_1282"
+
+	history = {
+		owner = BRM
+		add_core_of = BRM
+		victory_points = {
+			12317 1
+		}
+		buildings = {
+			infrastructure = 1
+			internet_station = 1
+		}
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.400 }
+		set_variable = { productivity_state_var = 250 }
+	}
+
+	provinces = {
+		7647 12317
+	}
+	manpower = 286000
+	buildings_max_level_factor = 1.000
+	state_category = state_00
+}

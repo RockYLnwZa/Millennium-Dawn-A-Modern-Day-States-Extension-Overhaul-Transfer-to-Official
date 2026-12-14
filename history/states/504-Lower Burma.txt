@@ -52,12 +52,12 @@ state = {
 		}
 		add_province_modifier = {
 			static_modifiers = { terrain_pathein }
-			province = { id = 1330 }
+			province = { id = 7254 }
 		}
 	}
 
 	provinces = {
-		1330 1417 7254 7382 10154 10223 10267 10283 10344 12127 12197 12267 12284 125
+		1330 1417 7254 7382 10154 10223 10267 10283 10344 12127 12197 12267 12284 125 4336
 	}
 	manpower = 16032847
 	buildings_max_level_factor = 1.000

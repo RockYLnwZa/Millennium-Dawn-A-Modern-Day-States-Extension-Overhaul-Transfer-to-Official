@@ -5,16 +5,15 @@ state = {
 	state_category = state_07
 
 	resources = {
-		oil = 2
-		rubber = 164
-		tungsten = 6
+		oil = 30
+		rubber = 146
+		tungsten = 16
 	}
 
 	history = {
 		owner = SIA
 		set_variable = { state_renewable_capacity_factor_modifier_var = 0.699 }
 		victory_points = { 12201 5 } #Surat Thani
-		victory_points = { 12122 1 } #Hua Hin
 		victory_points = { 12230 1 } #Phuket
 		victory_points = { 1337 1 } #Nakhon Si Thammarat
 		victory_points = { 12286 1 } #Trang
@@ -46,6 +45,6 @@ state = {
 	}
 
 	provinces = {
-		12122 4392 12220 4388 1308 1281 10158 12201 4312 12230 1394 1366 12286 10156 4371 1337
+		1281 10158 12201 4312 12230 1394 1366 12286 10156 4371 1337 1308 4388 4392 12122 12220
 	}
 }

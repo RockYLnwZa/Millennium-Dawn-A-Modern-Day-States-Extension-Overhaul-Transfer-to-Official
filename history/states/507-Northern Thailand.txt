@@ -3,9 +3,8 @@ state = {
 	name = "STATE_507"
 
 	resources = {
-		oil = 3
-		steel = 3
-		rubber = 16
+		steel = 24
+		rubber = 56
 	}
 
 	history = {
@@ -18,23 +17,17 @@ state = {
 			1990 1
 		}
 		victory_points = {
-			10411 1
-		}
-		victory_points = {
-			7353 1
-		}
-		victory_points = {
 			7492 1
 		}
 		buildings = {
 			infrastructure = 1
 			internet_station = 0
 			offices = 1
-			arms_factory = 3
-			industrial_complex = 9
+			arms_factory = 2
+			industrial_complex = 6
 			renewable_energy_infra = 1
-			air_base = 4
-			fossil_powerplant = 4
+			air_base = 3
+			fossil_powerplant = 3
 		}
 		set_variable = { hydroelectric_energy_production_var = 0.312 }
 		set_variable = { hydroelectric_energy_storage_var = 0 }
@@ -49,9 +42,9 @@ state = {
 	}
 
 	provinces = {
-		1253 1488 1990 4496 4566 7312 7338 7353 7492 7531 7544 7559 7572 7675 8045 10371 10398 10411 12173 12345 152 159
+		1253 1488 1990 4496 7492 7531 7675 8045 10371
 	}
-	manpower = 11392341
+	manpower = 8500000
 	buildings_max_level_factor = 1.000
-	state_category = state_09
+	state_category = state_08
 }

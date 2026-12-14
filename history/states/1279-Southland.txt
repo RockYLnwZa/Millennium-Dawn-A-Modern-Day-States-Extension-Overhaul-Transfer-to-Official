@@ -1,0 +1,49 @@
+state = {
+	id = 1279
+	name = "STATE_1279"
+
+    resources = {
+		oil = 3
+		steel = 1
+        aluminium = 3
+	}
+
+	history = {
+		owner = NZL
+		add_core_of = NZL
+		victory_points = {
+			8241 2
+		}
+		victory_points = {
+			2211 3
+		}
+		victory_points = {
+			12988 1
+		}
+		buildings = {
+			infrastructure = 2
+			internet_station = 1
+			8241 = {
+				naval_base = 2
+			}
+		}
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.620 }
+		set_variable = { productivity_state_var = 620 }
+
+		add_province_modifier = {
+			static_modifiers = { terrain_invercargill }
+			province = { id = 8241 }
+		}
+		add_province_modifier = {
+			static_modifiers = { terrain_dunedin }
+			province = { id = 2211 }
+		}
+	}
+
+	provinces = {
+		2203 2211 8241 12974 12988
+	}
+	manpower = 100000
+	buildings_max_level_factor = 1.000
+	state_category = state_00
+}

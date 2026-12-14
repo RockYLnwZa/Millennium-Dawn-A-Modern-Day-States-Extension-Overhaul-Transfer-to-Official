@@ -1,0 +1,51 @@
+state = {
+	id = 1258
+	name = "STATE_1258"
+
+	resources = {
+		rubber = 16
+		aluminium = 4
+	}
+
+	history = {
+		owner = SIA
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.000 }
+		
+		victory_points = { 12195 5 }
+		victory_points = { 7601 1 }
+		victory_points = { 12264 5 }	
+
+		buildings = {
+			infrastructure = 2
+			internet_station = 1
+			industrial_complex = 3
+			offices = 1
+			renewable_energy_infra = 1
+			air_base = 2
+			fossil_powerplant = 2
+		}
+		
+		add_state_modifier = {
+			modifier = {
+				local_resources_factor = 0.50
+				state_production_speed_buildings_factor = 0.15
+				local_building_slots_factor = 0.20
+			}
+		}
+
+		add_core_of = SIA
+		set_variable = { productivity_state_var = 200 }
+
+		add_province_modifier = {
+			static_modifiers = { terrain_nakhon_ratchasima }
+			province = { id = 12195 }
+		}
+	}
+
+	provinces = {
+		7601 10438 12195 12264 12388 12417 12431
+	}
+	manpower = 8579547
+	buildings_max_level_factor = 1.000
+	state_category = state_08
+}

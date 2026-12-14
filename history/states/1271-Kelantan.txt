@@ -1,0 +1,41 @@
+state = {
+	id = 1271
+	name = "STATE_1271"
+
+	resources = {
+		oil = 3
+		rubber = 10
+	}
+
+	history = {
+		owner = MAY
+		set_variable = { state_renewable_capacity_factor_modifier_var = 0.566 }
+		victory_points = {
+			6029 5
+		}
+		buildings = {
+			infrastructure = 2
+			internet_station = 1
+			industrial_complex = 1
+			air_base = 1
+			6029 = {
+				naval_base = 2
+			}
+			fossil_powerplant = 1
+		}
+		add_core_of = MAY
+		set_variable = { productivity_state_var = 376 }
+
+		add_province_modifier = {
+			static_modifiers = { terrain_kota_bharu }
+			province = { id = 6029 }
+		}
+	}
+
+	provinces = {
+		6029 7329 6022 10227
+	}
+	manpower = 1300000
+	buildings_max_level_factor = 1.000
+	state_category = state_02
+}

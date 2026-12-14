@@ -9,17 +9,14 @@ state = {
 	history = {
 		owner = CBD
 		set_variable = { state_renewable_capacity_factor_modifier_var = 0.618 }
-		victory_points = {
-			4302 5
-		}
-		victory_points = {
-			4251 1
-		}
+		victory_points = { 4302 5 }
+		victory_points = { 4251 1 }
+		victory_points = { 12460 1 }
+		
 		buildings = {
 			infrastructure = 0
 			internet_station = 0
 			air_base = 1
-
 		}
 		add_core_of = CBD
 		set_variable = { productivity_state_var = 429 }
@@ -31,7 +28,7 @@ state = {
 	}
 
 	provinces = {
-		1324 4251 4302 10467 12460 172
+		4251 4302 10467 12460 12447
 	}
 	manpower = 2456165
 	buildings_max_level_factor = 1.000

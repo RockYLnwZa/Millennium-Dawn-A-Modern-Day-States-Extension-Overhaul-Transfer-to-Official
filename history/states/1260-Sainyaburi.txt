@@ -1,0 +1,29 @@
+state = {
+	id = 1260
+	name = "STATE_1260"
+	
+	history = {
+		owner = LAO
+		set_variable = { state_renewable_capacity_factor_modifier_var = 1.500 }
+		victory_points = { 10330 1 }
+		
+		buildings = {
+			infrastructure = 2
+			renewable_energy_infra = 1
+		}
+		
+		set_variable = { hydroelectric_energy_production_var = 0.500 }
+		set_variable = { hydroelectric_energy_storage_var = 2.500 }
+		add_dynamic_modifier = { modifier = hydroelectric_infrastructure_in_state }
+		
+		add_core_of = LAO
+		set_variable = { productivity_state_var = 250 }
+	}
+	
+	provinces = {
+		10330 10356 10456 14045
+	}
+	manpower = 500000
+	buildings_max_level_factor = 1.000
+	state_category = state_01
+}
